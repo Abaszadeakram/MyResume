@@ -1,0 +1,210 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body{
+    background-color: lightgrey;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container{
+    position: relative;
+    width: 100%;
+    min-width: 1000px;
+    min-height: 1000px;
+    background: #fff;
+    margin: 50px;
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    box-shadow: 0 35px 55px gray;
+}
+
+.container .left{
+    position: relative;
+    background-color: rgb(21, 155, 164);
+    padding: 40px;
+}
+
+.container .right{
+    position: relative;
+    background-color: gray;
+    padding: 40px;
+}
+
+.profiletext{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    border-bottom: 1px solid gray;
+}
+.profiletext .profileImg{
+    position: relative;
+    width: 250px;
+    height: 300px;
+    border-radius: 50%;
+    overflow: hidden;
+}
+.profiletext .profileImg img{
+    position: absolute;
+    top:0;
+    left:0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.profiletext h2{
+    color:white;
+    font-size: 25px;
+    margin-top: 20px;
+    text-transform: uppercase;
+    text-align: center;
+    font-weight: 700;
+    line-height: 30px;
+}
+.profiletext h2 span{
+    font-size: 15px;
+    font-weight: bold;
+}
+.Info{
+    padding: 40px;
+}
+.title{
+    color: white;
+    text-transform: uppercase;
+    font-weight: 700;
+    letter-spacing: 0.6px;
+    margin-bottom: 20px;
+}
+.Info ul{
+    position: relative;
+    width: 130%;
+}
+.Info ul li{
+    position: relative;
+    list-style: none;
+    margin: 10px 0;
+    cursor: pointer;
+}
+
+.Info ul li .icon{
+    display: inline-block;
+    width: 30px;
+    font-size: 30px;
+   color:#0af6d7;
+   margin-right: 5px;
+}
+.Info ul li span{
+    color: white;
+    font-weight: 700;
+}
+
+.Infoeducation{
+  margin-bottom: 15px;
+}
+.Infoeducation ul li{
+    list-style: none;
+    margin-bottom: 10px;
+}
+.Infoeducation h5{
+    color:#0af6d7;
+    font-weight:500 ;
+
+}
+.Infoeducation h4{
+    color: white;
+    font-weight: 500;
+}
+.Infoeducation p{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 18px;
+}
+
+.InfoLanguage ul li{
+  list-style: none;
+  line-height: 25px;
+}
+.InfoLanguage ul li span{
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+.InfoLanguage .percent{
+    position: relative;
+    width: 100%;
+    height: 6px;
+    background: white;
+    display: block;
+    margin-top: 5px;
+}
+.InfoLanguage .percent div{
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    background: #0af6d7;
+}
+.right .about h2{
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(63, 208, 184);
+     text-transform: uppercase;
+}
+.right .about p{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+    margin: 30px;
+    font-weight: 700;
+
+}
+.right .about ul li{
+    list-style: none;
+    line-height: 40px;
+}
+
+.right .about ul li span{
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+    font-size: 20px;
+}
+.right .about ul li .percent{
+     position: relative;
+    width: 100%;
+    height: 13px;
+    background: white;
+    display: block;
+    margin-top: 5px;
+}
+.right .about ul li .percent div{
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    background: #41746d;
+}
+
+.right .about h2{
+    margin-top: 30px;
+}
+.right .about ul li .fa-solid{
+ margin-right: 10px;
+ color: white;
+ 
+}
+.right .about ul li {
+    font-weight: bold;
+}
+
+@media(max-width:1000px){
+    .container{
+        margin:10px;
+        grid-template-columns: repeat(1,1fr);
+    }
+
+
+}
